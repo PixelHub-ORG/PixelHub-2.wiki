@@ -1,6 +1,5 @@
 <h1 align="center">Bienvenido a la Wiki de PixelHub-2 </h1>
 
-# pixel-hub
 * Grupo 1
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y Gestión de la Configuración
