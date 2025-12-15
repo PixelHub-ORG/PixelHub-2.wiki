@@ -1,4 +1,4 @@
-# Pixel-hub-2 | Diario del Equipo
+# PixelHub2 | Diario del Equipo
 * Grupo 1 
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
