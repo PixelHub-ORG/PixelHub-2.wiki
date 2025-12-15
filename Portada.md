@@ -1,4 +1,4 @@
-<h1 align="center">Bienvenido a la Wiki del proyecto 🚀</h1>
+<h1 align="center">Bienvenido a la Wiki de PixelHub-2 </h1>
 
 # pixel-hub
 * Grupo 1
